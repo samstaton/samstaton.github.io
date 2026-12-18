@@ -9,11 +9,11 @@ Section 4.1.2, as written, does not present a category: the reindexing
 relation given there is not a congruence, so composition is not well
 defined on equivalence classes, and equation (19) does not describe the
 hom-sets. The proof of Theorem 25 relies on it, and is incomplete in its
-current form. The category itself does exist, and we have corrected
+current form. The category itself does exist, and we have other
 constructions that establish the theorem.
 
 Sections 3, 5 and 6 are unaffected.
 
 A corrigendum will follow.
 
-Last updated August 2026.
+Last updated December 2026.
