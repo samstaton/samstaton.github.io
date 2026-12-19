@@ -7,11 +7,11 @@ D. Roy, S. Staton and H. Yang.
 
 In Section 4.1.2 we claimed to present a category, but, as written, the
 reindexing relation given there is not a congruence, so composition is
-not well defined on equivalence classes, and equation (19) does not
-describe the hom-sets. The proof of Theorem 25 in this paper relies on
-this presentation. The category itself does exist, and we have since
-found other characterizations that do support a proper proof of
-Theorem 25.
+not well defined on equivalence classes. The proof of Theorem 25 in this
+paper relies on a presentation of this category. A category that repairs
+the proof does exist but its hom-sets are not given by equation (19). We
+have since found other characterizations that do support a proper proof
+of Theorem 25.
 
 Sections 3, 5 and 6 are unaffected.
 
